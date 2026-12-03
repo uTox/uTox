@@ -10,6 +10,7 @@ If you're looking for it to "just work" you're going to want [these instructions
 - [Unix-like](#unix-like)
   * [Linux](#linux)
   * [Ubuntu](#ubuntu)
+  * [openSUSE](#opensuse)
   * [OpenBSD](#openbsd)
   * [FreeBSD and DragonFlyBSD](#freebsd-and-dragonflybsd)
   * [NetBSD](#netbsd)
@@ -95,6 +96,14 @@ sudo checkinstall
 Have fun!
 
 If you're looking for a good IDE, Netbeans is very easy to set up for uTox. In fact, you can just create a new project from the existing sources and everything should work fine.
+
+### openSUSE
+
+```bash
+sudo zypper install gcc gcc-c++ make libtool automake check-devel git yasm libopus-devel libvpx-devel pkg-config fontconfig-devel dbus-1-devel libv4l-devel libXrender-devel openal-soft-devel libXext-devel cmake
+```
+
+Then follow the [Linux](#linux) instructions above.
 
 ### OpenBSD
 
